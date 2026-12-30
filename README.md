@@ -1,4 +1,4 @@
-# CODE1234 - 课程中文名称
+# MATH2023 - 程序设计思维与实践
 <!-- TOML-META: repo_type="normal" -->
 
 在这里填写课程的简要介绍。
